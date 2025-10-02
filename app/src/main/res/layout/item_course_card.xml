@@ -1,0 +1,116 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/color_surface"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/course_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Machine Learning Fundamentals"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_text"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/course_instructor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prof. Amit Sharma"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/course_institution"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IIT Bombay"
+            android:textSize="12sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/course_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Foundation concepts of ML algorithms and statistical learning"
+            android:textSize="12sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginBottom="16dp"
+            android:lineSpacingMultiplier="1.2" />
+
+        <ProgressBar
+            android:id="@+id/course_progress_bar"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:progress="75"
+            android:max="100"
+            android:progressTint="@color/color_primary"
+            android:progressBackgroundTint="@color/color_secondary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/course_progress_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="75% Complete"
+            android:textSize="12sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginBottom="16dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider_color"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/course_grade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_success"
+                android:background="@color/color_bg_3"
+                android:padding="6dp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/course_assignments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 pending assignments"
+                android:textSize="12sp"
+                android:textColor="@color/color_text_secondary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

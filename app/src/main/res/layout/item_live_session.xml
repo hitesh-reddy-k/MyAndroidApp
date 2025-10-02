@@ -1,0 +1,56 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/color_bg_1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/session_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Support Vector Machines"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_text"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/session_instructor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prof. Amit Sharma"
+            android:textSize="12sp"
+            android:textColor="@color/color_primary"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/session_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Oct 2, 2024 • 2:00 PM - 3:30 PM"
+            android:textSize="12sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/join_session_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="Join Session"
+            android:textSize="12sp"
+            android:backgroundTint="@color/color_primary"
+            android:textColor="@color/color_btn_primary_text" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

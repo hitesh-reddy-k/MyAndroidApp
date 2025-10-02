@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Canteen Theme Colors -->
+    <color name="colorPrimary">#E85D3C</color> <!-- Warm Orange/Red for appetite stimulation -->
+    <color name="colorPrimaryDark">#D14726</color> <!-- Darker shade for status bar -->
+    <color name="colorAccent">#FFA726</color> <!-- Golden/Orange accent for buttons and highlights -->
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#FFF8F0</color> <!-- Warm cream background -->
+    <color name="cardBackground">#FFFFFF</color> <!-- Pure white for cards -->
+    <color name="accent_color">#F57C00</color> <!-- Bright orange for accents -->
+
+    <!-- Text Colors -->
+    <color name="primary_text_color">#5D4037</color> <!-- Dark brown for main text -->
+    <color name="secondary_text_color">#795548</color> <!-- Medium brown for secondary text -->
+    <color name="textPrimary">#3E2723</color> <!-- Deep brown for emphasis -->
+    <color name="textSecondary">#8D6E63</color> <!-- Light brown for less important text -->
+    <color name="hintColor">#A1887F</color> <!-- Muted brown for hints -->
+
+    <!-- Button and Interactive Elements -->
+    <color name="colorButtonText">#FFFFFF</color> <!-- White text on buttons -->
+    <color name="rippleColor">#33F57C00</color> <!-- Semi-transparent orange for ripple effects -->
+
+    <!-- Other Elements -->
+    <color name="errorText">#D32F2F</color> <!-- Red for errors -->
+    <color name="progressBackground">#E0E0E0</color> <!-- Light gray for progress bars -->
+    <color name="error_color">#D32F2F</color> <!-- Red for error indicators -->
+
+    <!-- Additional Canteen Colors -->
+    <color name="foodRed">#FF5252</color> <!-- For spicy food indicators -->
+    <color name="vegGreen">#4CAF50</color> <!-- For vegetarian indicators -->
+    <color name="mealYellow">#FFB300</color> <!-- For meal type indicators -->
+    <color name="dividerColor">#E0E0E0</color> <!-- Light divider color -->
+
+        <!-- Light Mode Colors -->
+        <color name="color_background">#FCFCF9</color>
+        <color name="color_surface">#FFFFFD</color>
+        <color name="color_text">#13343B</color>
+        <color name="color_text_secondary">#626C71</color>
+        <color name="color_primary">#21808D</color>
+        <color name="color_primary_hover">#1D7480</color>
+        <color name="color_primary_active">#1A6873</color>
+        <color name="color_secondary">#F5F5F5</color>
+        <color name="color_btn_primary_text">#FCFCF9</color>
+        <color name="color_error">#C0152F</color>
+        <color name="color_success">#21808D</color>
+        <color name="color_warning">#A84B2F</color>
+        <color name="color_info">#626C71</color>
+
+        <!-- Background Colors -->
+        <color name="color_bg_1">#3B82F614</color>
+        <color name="color_bg_2">#F59E0B14</color>
+        <color name="color_bg_3">#22C55E14</color>
+        <color name="color_bg_4">#EF444414</color>
+        <color name="color_bg_5">#9333EA14</color>
+        <color name="color_bg_6">#F9731614</color>
+        <color name="color_bg_7">#EC489914</color>
+        <color name="color_bg_8">#06B6D414</color>
+
+        <!-- Material Design Colors -->
+        <color name="purple_200">#FFBB86FC</color>
+        <color name="purple_500">#FF6200EE</color>
+        <color name="purple_700">#FF3700B3</color>
+        <color name="teal_200">#FF03DAC5</color>
+        <color name="teal_700">#FF018786</color>
+        <color name="black">#FF000000</color>
+        <color name="white">#FFFFFFFF</color>
+
+        <!-- Card and Border Colors -->
+        <color name="card_background">@color/color_surface</color>
+        <color name="divider_color">#1F5E5240</color>
+
+</resources>

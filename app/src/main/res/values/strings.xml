@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">EduMesh</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="open_drawer">Open</string>
+    <string name="close_drawer">Close</string>
+
+    <string name="app_logo">EduMesh</string>
+    <string name="app_tagline">AI/ML Learning Platform</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+
+    <!-- Navigation Menu Items -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_courses">My Courses</string>
+    <string name="nav_live_sessions">Live Sessions</string>
+    <string name="nav_assignments">Assignments</string>
+    <string name="nav_resources">Resources</string>
+    <string name="nav_discussion">Discussion</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common Strings -->
+    <string name="welcome_message">Welcome to EduMesh</string>
+    <string name="platform_subtitle">Advanced AI/ML Learning Platform</string>
+    <string name="join_live_lecture">Join Live Lecture</string>
+    <string name="view_assignments">View Assignments</string>
+    <string name="access_resources">Access Resources</string>
+    <string name="ask_doubt">Ask Doubt</string>
+
+    <!-- Dialog Strings -->
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="select_course">Select Course</string>
+    <string name="doubt_title_hint">Brief summary of your doubt</string>
+    <string name="doubt_description_hint">Explain your doubt in detail...</string>
+</resources>

@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="160dp"
+    android:background="@color/color_primary"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="bottom">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EduMesh"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_btn_primary_text"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AI/ML Learning"
+        android:textSize="16sp"
+        android:textColor="@color/color_btn_primary_text"
+        android:alpha="0.8" />
+
+</LinearLayout>
